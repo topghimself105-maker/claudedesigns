@@ -10,7 +10,7 @@ const os = require('os');
 const http = require('http');
 const express = require('express');
 const { WebSocketServer } = require('ws');
-const pty = require('@homebridge/node-pty-prebuilt-multiarch');
+const pty = require('node-pty');
 
 const PORT = Number(process.env.PORT || 4369);
 const HOST = '127.0.0.1';
