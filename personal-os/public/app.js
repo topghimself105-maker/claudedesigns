@@ -217,6 +217,19 @@
     if (d.ok) setWall(d.file);
   });
 
+  // ---------------------------------------------------------------- glass: how see-through the windows are
+  const GKEY = 'personal-os.glass.v1';
+  const setGlass = v => {
+    const t = v / 100, root = document.documentElement.style;
+    root.setProperty('--win-alpha', (0.36 - 0.33 * t).toFixed(3));
+    root.setProperty('--win-blur', (26 - 25 * t).toFixed(1) + 'px');
+    $('#grange').value = v; $('#gval').textContent = v + '%';
+    try { localStorage.setItem(GKEY, v); } catch (e) { /* storage off */ }
+  };
+  $('#grange').oninput = e => setGlass(+e.target.value);
+  let g0 = 70; try { const s = localStorage.getItem(GKEY); if (s !== null) g0 = +s; } catch (e) { /* storage off */ }
+  setGlass(g0);
+
   setZoom(100);
   restore();
 })();

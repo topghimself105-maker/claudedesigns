@@ -11,6 +11,9 @@
   --radius: 14px;
   --sans: 'Inter', system-ui, sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, monospace;
+  --win-rgb: 38, 38, 44;
+  --win-alpha: 0.12;
+  --win-blur: 9px;
   --up: #9fe3b4;
   --down: #f0a3a3;
 }
@@ -21,6 +24,7 @@ body.light {
   --muted: rgba(40, 36, 30, 0.62);
   --faint: rgba(40, 36, 30, 0.4);
   --edge: rgba(255, 255, 255, 0.5);
+  --win-rgb: 245, 243, 238;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; overflow: hidden; background: #2b2a27; color: var(--text); font: 13px/1.4 var(--sans); }
@@ -90,11 +94,22 @@ input { font: inherit; color: inherit; }
 #zoom { position: fixed; top: 42px; right: 16px; z-index: 40; }
 #zoom button { width: 20px; color: var(--muted); }
 #zoom input { width: 110px; accent-color: rgba(255,255,255,.8); }
+#glassctl { position: fixed; top: 42px; right: 268px; z-index: 40; }
+#glassctl input { width: 110px; accent-color: rgba(255,255,255,.8); }
+#gval { width: 36px; text-align: right; font-variant-numeric: tabular-nums; }
 #zval { width: 36px; text-align: right; font-variant-numeric: tabular-nums; }
 
 /* canvas + windows */
 #canvas { position: fixed; inset: 0; z-index: 10; transform-origin: 0 0; }
 .win { position: absolute; display: flex; flex-direction: column; min-width: 280px; min-height: 180px; overflow: hidden; }
+/* windows: see-through glass, set with the "Glas" slider (0 = frosted, 100 = clear) */
+.win.glass {
+  background: rgba(var(--win-rgb), var(--win-alpha));
+  -webkit-backdrop-filter: blur(var(--win-blur)) saturate(1.2);
+  backdrop-filter: blur(var(--win-blur)) saturate(1.2);
+  text-shadow: 0 1px 2px rgba(0,0,0,.45);
+}
+body.light .win.glass { text-shadow: 0 1px 2px rgba(255,255,255,.5); }
 .win.focus { border-color: rgba(255,255,255,.32); box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 24px 70px rgba(0,0,0,.36); }
 .win-head { display: flex; align-items: center; gap: 8px; height: 34px; padding: 0 10px 0 12px; cursor: grab; flex: none; border-bottom: 1px solid var(--edge-soft); user-select: none; }
 .win-head:active { cursor: grabbing; }
