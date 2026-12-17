@@ -1,0 +1,15 @@
+{
+  "_note": "Voorbeelddata (simulated). Vervang door je eigen journal en zet sample op false. Velden volgen je TMU-journal.",
+  "sample": true,
+  "instrument": "NQ",
+  "trades": [
+    { "date": "2026-12-01", "side": "Long",  "news": "High Impact", "dol": "Previous Daily High", "poi": "BISI",        "entry": "OTE", "r": 2.4 },
+    { "date": "2026-12-02", "side": "Short", "news": "CPI",         "dol": "Sell-Side Liquidity", "poi": "Order Block", "entry": "OB",  "r": -1 },
+    { "date": "2026-12-03", "side": "Long",  "news": "High Impact", "dol": "Previous Weekly High","poi": "Breaker",     "entry": "OTE", "r": 3.1 },
+    { "date": "2026-12-04", "side": "Long",  "news": "NFP",         "dol": "Buy-Side Liquidity",  "poi": "BISI",        "entry": "BISI","r": 2.8 },
+    { "date": "2026-12-08", "side": "Short", "news": "High Impact", "dol": "Previous Daily Low",  "poi": "SIBI",        "entry": "SIBI","r": 3.3 },
+    { "date": "2026-12-09", "side": "Long",  "news": "FOMC",        "dol": "Imbalance",           "poi": "Mitigation",  "entry": "OTE", "r": -1 },
+    { "date": "2026-12-10", "side": "Long",  "news": "High Impact", "dol": "Previous Daily High", "poi": "BPR",         "entry": "OB",  "r": 2.7 },
+    { "date": "2026-12-11", "side": "Short", "news": "High Impact", "dol": "Previous Session Low","poi": "Order Block", "entry": "OTE", "r": 3.1 }
+  ]
+}

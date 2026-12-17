@@ -1,0 +1,17 @@
+{
+  "_note": "Voorbeelddata. Vervang door je eigen leads en deals en zet sample op false.",
+  "sample": true,
+  "title": "Pipeline",
+  "currency": "EUR",
+  "stages": ["Lead", "Gekwalificeerd", "Call gepland", "Voorstel", "Gewonnen"],
+  "deals": [
+    { "name": "Lead A", "stage": "Lead", "value": 0 },
+    { "name": "Lead B", "stage": "Lead", "value": 0 },
+    { "name": "Lead C", "stage": "Gekwalificeerd", "value": 0 },
+    { "name": "Lead D", "stage": "Call gepland", "value": 0 },
+    { "name": "Lead E", "stage": "Call gepland", "value": 0 },
+    { "name": "Lead F", "stage": "Voorstel", "value": 0 },
+    { "name": "Lead G", "stage": "Gewonnen", "value": 0 }
+  ],
+  "weekly": [2, 4, 3, 6, 5, 8, 7, 9]
+}

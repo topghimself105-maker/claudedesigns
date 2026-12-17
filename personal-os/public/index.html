@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Personal OS</title>
+<link rel="stylesheet" href="/vendor/inter/400.css">
+<link rel="stylesheet" href="/vendor/inter/500.css">
+<link rel="stylesheet" href="/vendor/inter/600.css">
+<link rel="stylesheet" href="/vendor/mono/400.css">
+<link rel="stylesheet" href="/vendor/xterm/css/xterm.css">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="wallpaper"></div>
+
+<header id="menubar" class="glass-bar">
+  <div class="mb-left"><span class="mb-logo">◐</span><b>Personal OS</b></div>
+  <div class="mb-right">
+    <span class="mb-icon" title="Netwerk">⌁</span><span class="mb-icon" title="Agents">◎</span><span class="mb-icon" title="Meldingen">◔</span>
+    <span id="clock"></span>
+  </div>
+</header>
+
+<aside id="sidebar" class="glass">
+  <div class="sb-head"><span>Build</span><button class="ghost" id="theme">◑ Theme</button></div>
+  <nav class="sb-nav">
+    <button class="sb-item" data-act="new-chat"><i>✎</i>New chat</button>
+    <button class="sb-item" data-act="reset"><i>⌗</i>Reset layout</button>
+  </nav>
+  <div class="sb-label">New terminal</div>
+  <div class="sb-term">
+    <button data-term="shell">▭ Shell</button><button data-term="claude">✳ Claude</button><button data-term="codex">◇ Codex</button>
+  </div>
+  <div class="sb-label">Workspaces <span id="active-count" class="muted"></span></div>
+  <div class="sb-search"><input id="find" placeholder="Find workspace or terminal"></div>
+  <div id="workspaces"></div>
+</aside>
+
+<div id="dock" class="glass">
+  <button title="Selecteren">⬉</button><button title="Verplaatsen">✋</button><button title="Notities">◷</button>
+  <button title="Volledig scherm" id="fullscreen">⤢</button><button title="Lagen" id="tile">◫</button>
+</div>
+
+<div id="topcenter">
+  <div class="pill glass"><span class="dot"></span><span id="cardcount">Canvas · 0 cards</span></div>
+</div>
+<div id="zoom" class="pill glass">
+  <button id="zout">−</button><input id="zrange" type="range" min="60" max="130" value="100"><button id="zin">+</button><span id="zval">100%</span>
+</div>
+
+<main id="canvas"></main>
+
+<template id="tpl-window">
+  <section class="win glass">
+    <header class="win-head"><span class="win-icon"></span><span class="win-title"></span><span class="win-sub"></span>
+      <span class="win-actions"><button class="w-max" title="Maximaliseren">⤢</button><button class="w-close" title="Sluiten">✕</button></span></header>
+    <div class="win-body"></div>
+    <div class="win-resize"></div>
+  </section>
+</template>
+
+<script src="/vendor/xterm/lib/xterm.js"></script>
+<script src="/vendor/xterm-fit/lib/addon-fit.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
