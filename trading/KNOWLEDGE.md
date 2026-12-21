@@ -35,21 +35,32 @@ Overview spreadsheet: `trading_overview.xlsx` (rebuild with `python3 build_overv
 3. Find your DOL, and see if there are any HTF SMTs. If there is an HTF SMT against your bias,
    it will likely be used to reprice against your bias before eventually expanding towards the DOL.
 4. Is there an HTF SMT?
-   - **Yes, against your bias:** wait for the HTF SMT to be broken (owner wrote "despair"), or wait
-     for a key level to be reached and leaving an HTF SMT. **Otherwise, DO NOT TRADE.**
+   - **Yes, against your bias:** wait for an HTF **displacement** (the Miro board says "despair"; the owner
+     means displacement), or wait for a key level to be reached and leaving an HTF SMT.
+     Only after the HTF displacement do we look at the lower timeframes. **Otherwise, DO NOT TRADE.**
    - **Yes, with your bias:** anticipate clear one-sided OF, using AMD cycles, also on the higher timeframes.
    - **No:** wait for a session SMT to appear; a 90M cycle would be nice.
 
 ### Step 2: Entry
-1. Key POI is hit in the TOI, together with a 243 H/L, or a 43/53.
+1. Key POI is hit in the TOI, together with a PO3 range level: 243 or 81 on the intraday charts,
+   729 or 2187 on the higher timeframes. (Goldbach levels such as 47/53 are no longer used.)
+   TOI = the ICT macros, Eastern time (xx:42 to xx:15 windows, e.g. 8:42-9:15, 9:42-10:15, 10:42-11:15,
+   12:45-13:15, 13:42-14:15, 14:45-15:15). London macros are not part of the owner's TOI.
    - Didn't give support or resistance, broke right through it: **still have patience, don't trade
      until more confirmation.**
    - Gave support or resistance: look for an RB or CSD on the 1m chart.
 2. Is there a 1m MSS with a body close after the sweep? No: patience, no trade.
 3. Did the MSS leave behind a clear 1m/15s Breaker Block? No: patience, no trade.
 4. **Yes: EXECUTE TRADE.**
-   - Size the position based on drawdown: max 5% to 10% of your max drawdown limit.
+   - Size the position based on drawdown: the risk per trade is a share of the max drawdown limit
+     (see open question 1: the percentage still has to be pinned down).
    - Hard stop-loss goes strictly behind the sweep high/low.
+
+### Step 3: Trade management
+- **TP1:** usually at 2R, at an equilibrium or an 81 fractal, combined with time cycles.
+- **TP2:** usually at the range high or range low, together with a time cycle (buyside or sellside liquidity).
+- **After TP1 is hit:** the owner moves the SL up. Whether this helps RR and win rate is **not known yet**:
+  test it in the backtest (columns "Result if SL to BE at TP1" and "Result if held").
 
 ### Timeframe pairing (from the notes)
 1m chart uses 15m PD arrays; 5m uses 1H; 15m uses 4H; 1H uses 4H; 4H uses weekly.
@@ -73,7 +84,7 @@ Overview spreadsheet: `trading_overview.xlsx` (rebuild with `python3 build_overv
 | Real IFVG (Frank livestream 11-1-26) | Forms in the POI and in an HTF box; extend the previous 90m cycle high/low. |
 | Premium / discount | Above an open = premium, below = discount. |
 | PO3 numbers | Powers of 3 (9, 27, 81, 243, 729...). Swings, order blocks and gaps tend to be PO3-sized. |
-| Goldbach levels | Prime pairs that sum to 100 (3/97, 11/89, 17/83, 29/71, 41/59, 47/53); non-Goldbach 23/77, 35/65. Dealing range anchored on the CME settlement/fix price. |
+| Goldbach levels (no longer used) | Prime pairs that sum to 100 (3/97, 11/89, 17/83, 29/71, 41/59, 47/53); non-Goldbach 23/77, 35/65. Dealing range anchored on the CME settlement/fix price. |
 | QT theory | 4 quarters per year/week/day/session. Q1 expands means Q2 likely consolidates, and vice versa. True open = start of Q2; a time filter for Judas swings and stop hunts. |
 | No-daily-bias plan | Bullish: draw to a low key level, expand with a BISI, retrace into the BISI, POI = old SIBI on the leg lower. Bearish: mirror image. |
 
@@ -115,15 +126,25 @@ has a few rows where "Win" has a negative PnL (2026-06-10, 2026-02-04, 2025-11-0
 
 ---
 
-## 4. Open questions for the owner
-1. "Wait for the HTF SMT to despair": does this mean "to be broken / invalidated"?
-2. "43/53" in the entry step: is 43 meant to be 47 (the Goldbach pair 47/53)?
-3. TOI: which exact windows count (the macro windows in the track record, 9:42-10:15 etc.)?
-4. Drawdown sizing: is "5% to 10% of max drawdown" the risk per trade on the funded account's limit?
-5. AMD field in the track record: is it the phase you *entered* in? (If so: entering in manipulation is the biggest leak.)
-6. Targets and partials: where is TP1/TP2, and when do you move SL to BE? The protocol does not say yet.
-7. LR / HR days: how do you decide a day is LR?
+## 4. Answered by the owner (2026-12-21)
+- "Despair" on the Miro board = **displacement**: wait for an HTF displacement, then look at the lower timeframes.
+- 43/53 was a Goldbach pair; Goldbach is **no longer used**. Only PO3 ranges: 243 and 81 intraday, 729 and 2187 on the HTF.
+- TOI = the ICT macros in **Eastern time**. No London macros.
+- AMD field in the track record = **the phase the owner entered in** (looked at afterwards).
+  So the data says: entries in the manipulation phase are the biggest leak (15% win rate, -$8,079),
+  entries in distribution are the edge (59%, +$12,628).
+- TP1 / TP2 / SL after TP1: see Step 3.
+- **LR day = low-resistance day:** price runs straight to the target instead of taking 1 to 2 hours to get there.
+
+## 4b. Still open
+1. **Sizing:** the Miro board says max 5-10% of the max drawdown. In chat the owner said a 5% risk on a
+   50k account (about EUR 500), which on a EUR 2,000 max drawdown is 25%. Which number is the rule?
+   (5-10% of EUR 2,000 = EUR 100-200 per trade.)
+2. **LR day:** how is a day recognised as LR *before* the session? (The day filter says: in an NFP week,
+   don't trade LR days.)
+3. **SL to BE after TP1:** better or worse for RR and win rate? To be settled by the backtest.
 
 ## 5. Growth log
 Add new lessons here with a date and the source (video, book page, mentor).
 - 2026-12-21: knowledge base created from Miro + Notion.
+- 2026-12-21: owner answered the first questions (displacement, PO3 only, ICT macros ET, AMD = entry phase, TP1/TP2, LR day).

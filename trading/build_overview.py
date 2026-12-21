@@ -38,11 +38,13 @@ P = [
  ('1.1', 'HTF OF read Weekly to 1H; PD arrays and S/R at key levels', 'No trade', 'Continue'),
  ('1.2', '1H chart: PWX and PDX aligned with HTF PD arrays', 'No trade', 'Continue'),
  ('1.3', 'DOL found; any HTF SMT?', 'Wait for a session SMT (90M cycle nice)', 'Go to 1.4'),
- ('1.4', 'HTF SMT is WITH your bias?', 'Wait for SMT to break or key level reached; otherwise DO NOT TRADE', 'Anticipate one-sided OF with AMD cycles'),
- ('2.1', 'Key POI hit in the TOI with a 243 H/L or 43/53, and it gave S/R?', 'Patience, no trade until more confirmation', 'Look for RB or CSD on 1m'),
+ ('1.4', 'HTF SMT is WITH your bias?', 'Wait for HTF displacement or key level reached; otherwise DO NOT TRADE', 'Anticipate one-sided OF with AMD cycles'),
+ ('2.1', 'Key POI hit in the TOI (ICT macro, ET) with a PO3 level (243/81; HTF 729/2187), and it gave S/R?', 'Patience, no trade until more confirmation', 'Look for RB or CSD on 1m'),
  ('2.2', '1m MSS with body close after the sweep?', 'Patience, no trade', 'Continue'),
  ('2.3', 'MSS left a clear 1m/15s Breaker Block?', 'Patience, no trade', 'EXECUTE'),
- ('2.4', 'Size: max 5-10% of max drawdown limit; hard SL behind sweep high/low', '', ''),
+ ('2.4', 'Size: risk = share of max drawdown (percentage still open); hard SL behind sweep high/low', '', ''),
+ ('3.1', 'TP1: ~2R at equilibrium or 81 fractal + time cycle', '', ''),
+ ('3.2', 'TP2: range high/low + time cycle (BSL/SSL)', '', ''),
 ]
 for p in P: ws.append(p)
 for row in ws.iter_rows(min_row=2):
@@ -95,13 +97,15 @@ for key in ['emotion_score', 'ta_score', 'trade_mgmt', 'risk', 'market']:
 # 5. Backtest template (fill while backtesting)
 ws = wb.create_sheet('Backtest')
 header(ws, ['Date', 'Session', 'Followed protocol? (Y/N)', 'Failed step', 'HTF IOF', 'AMD phase', 'POI', 'Entry',
-            'Risk (R)', 'Result (R)', 'Outcome', 'Screenshot link', 'Note'])
+            'Risk (R)', 'Result (R)', 'Outcome', 'Result if SL to BE at TP1 (R)', 'Result if held (R)', 'Screenshot link', 'Note'])
 ws.append(['', '', '', '', '', '', '', '', 1])
-ws['O1'] = 'Win rate'; ws['P1'] = '=IFERROR(COUNTIF(K:K,"Win")/(COUNTIF(K:K,"Win")+COUNTIF(K:K,"Loss")),"")'
-ws['O2'] = 'Avg R per trade'; ws['P2'] = '=IFERROR(AVERAGE(J2:J1000),"")'
-ws['O3'] = 'Avg win R'; ws['P3'] = '=IFERROR(AVERAGEIF(J2:J1000,">0"),"")'
-ws['O4'] = 'Avg loss R'; ws['P4'] = '=IFERROR(AVERAGEIF(J2:J1000,"<0"),"")'
-ws['P1'].number_format = '0%'
+ws['R1'] = 'Win rate'; ws['S1'] = '=IFERROR(COUNTIF(K:K,"Win")/(COUNTIF(K:K,"Win")+COUNTIF(K:K,"Loss")),"")'
+ws['R2'] = 'Avg R per trade'; ws['S2'] = '=IFERROR(AVERAGE(J2:J1000),"")'
+ws['R3'] = 'Avg win R'; ws['S3'] = '=IFERROR(AVERAGEIF(J2:J1000,">0"),"")'
+ws['R4'] = 'Avg loss R'; ws['S4'] = '=IFERROR(AVERAGEIF(J2:J1000,"<0"),"")'
+ws['R5'] = 'Total R, SL to BE'; ws['S5'] = '=SUM(L2:L1000)'
+ws['R6'] = 'Total R, held'; ws['S6'] = '=SUM(M2:M1000)'
+ws['S1'].number_format = '0%'
 
 wb.save('trading_overview.xlsx')
 print('saved trading_overview.xlsx')
