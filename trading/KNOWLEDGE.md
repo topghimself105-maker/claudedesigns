@@ -7,6 +7,7 @@ under **Open questions**: ask the owner before building on it.
 
 Data: `data/track_record.csv` (93 trades, 2025-11-03 to 2026-10-27), `data/emotions_log.csv` (22 sessions).
 Overview spreadsheet: `trading_overview.xlsx` (rebuild with `python3 build_overview.py`).
+Backtest: `backtest/backtest.xlsx` (plan in `backtest/BACKTEST_PLAN.md`).
 
 ---
 

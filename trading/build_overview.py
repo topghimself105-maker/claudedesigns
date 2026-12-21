@@ -94,18 +94,7 @@ for key in ['emotion_score', 'ta_score', 'trade_mgmt', 'risk', 'market']:
     for r in E: g[r[key]].append(float(r['pnl']))
     for v, p in g.items(): ws.append([key, v, len(p), round(sum(p))])
 
-# 5. Backtest template (fill while backtesting)
-ws = wb.create_sheet('Backtest')
-header(ws, ['Date', 'Session', 'Followed protocol? (Y/N)', 'Failed step', 'HTF IOF', 'AMD phase', 'POI', 'Entry',
-            'Risk (R)', 'Result (R)', 'Outcome', 'Result if SL to BE at TP1 (R)', 'Result if held (R)', 'Screenshot link', 'Note'])
-ws.append(['', '', '', '', '', '', '', '', 1])
-ws['R1'] = 'Win rate'; ws['S1'] = '=IFERROR(COUNTIF(K:K,"Win")/(COUNTIF(K:K,"Win")+COUNTIF(K:K,"Loss")),"")'
-ws['R2'] = 'Avg R per trade'; ws['S2'] = '=IFERROR(AVERAGE(J2:J1000),"")'
-ws['R3'] = 'Avg win R'; ws['S3'] = '=IFERROR(AVERAGEIF(J2:J1000,">0"),"")'
-ws['R4'] = 'Avg loss R'; ws['S4'] = '=IFERROR(AVERAGEIF(J2:J1000,"<0"),"")'
-ws['R5'] = 'Total R, SL to BE'; ws['S5'] = '=SUM(L2:L1000)'
-ws['R6'] = 'Total R, held'; ws['S6'] = '=SUM(M2:M1000)'
-ws['S1'].number_format = '0%'
+# Backtesting lives in backtest/backtest.xlsx (build_backtest.py)
 
 wb.save('trading_overview.xlsx')
 print('saved trading_overview.xlsx')
