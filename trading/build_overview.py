@@ -42,7 +42,7 @@ P = [
  ('2.1', 'Key POI hit in the TOI (ICT macro, ET) with a PO3 level (243/81; HTF 729/2187), and it gave S/R?', 'Patience, no trade until more confirmation', 'Look for RB or CSD on 1m'),
  ('2.2', '1m MSS with body close after the sweep?', 'Patience, no trade', 'Continue'),
  ('2.3', 'MSS left a clear 1m/15s Breaker Block?', 'Patience, no trade', 'EXECUTE'),
- ('2.4', 'Size (EUR 2,000 DD): eval EUR 400-500, funded EUR 200-300 (Miro rule: 5-10% of DD); hard SL behind sweep high/low', '', ''),
+ ('2.4', 'Size: EUR 150 risk per trade (EUR 2,000 DD, decided 2026-12-22); hard SL behind sweep high/low', '', ''),
  ('3.1', 'TP1: ~2R at equilibrium or 81 fractal + time cycle', '', ''),
  ('3.2', 'TP2: range high/low + time cycle (BSL/SSL)', '', ''),
 ]

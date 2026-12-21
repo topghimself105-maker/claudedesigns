@@ -53,7 +53,9 @@ Backtest: `backtest/backtest.xlsx` (plan in `backtest/BACKTEST_PLAN.md`).
 2. Is there a 1m MSS with a body close after the sweep? No: patience, no trade.
 3. Did the MSS leave behind a clear 1m/15s Breaker Block? No: patience, no trade.
 4. **Yes: EXECUTE TRADE.**
-   - Size the position based on drawdown (owner, 2026-12-21), on a EUR 2,000 max drawdown:
+   - **Current rule (owner decision, 2026-12-22): risk EUR 150 per trade** on a EUR 2,000 max drawdown,
+     for the coming weeks (simulated ruin chance ~4% vs ~48% at EUR 500).
+   - Previous practice (owner, 2026-12-21), on a EUR 2,000 max drawdown:
      **evaluation account: EUR 400-500 per trade** (owner calls it "5% of 50k"; EUR 500 is 1% of 50k);
      **funded account: EUR 200-300 per trade**.
      Note: this differs from the Miro board ("max 5-10% of max drawdown" = EUR 100-200). The owner's
@@ -141,7 +143,7 @@ has a few rows where "Win" has a negative PnL (2026-06-10, 2026-02-04, 2025-11-0
 - **LR day = low-resistance day:** price runs straight to the target instead of taking 1 to 2 hours to get there.
 
 ## 4b. Still open
-1. **Sizing:** current practice (EUR 400-500 eval, EUR 200-300 funded on a EUR 2,000 drawdown) is above the
+1. **Sizing:** DECIDED 2026-12-22: EUR 150 per trade. Earlier practice (EUR 400-500 eval, EUR 200-300 funded on a EUR 2,000 drawdown) is above the
    Miro rule (EUR 100-200). Math, not a rule: at EUR 500 per trade, 4 losses in a row end the account;
    at EUR 250, 8; at EUR 150, 13. The longest losing streak in the track record is 6 trades.
 2. **LR / HR day:** the owner can only recognise it **afterwards**, in the trade recap. So it cannot be used
@@ -156,3 +158,4 @@ Add new lessons here with a date and the source (video, book page, mentor).
 - 2026-12-21: knowledge base created from Miro + Notion.
 - 2026-12-21: owner answered the first questions (displacement, PO3 only, ICT macros ET, AMD = entry phase, TP1/TP2, LR day).
 - 2026-12-21: sizing per account type recorded; LR/HR only known afterwards; SL-to-BE goes to backtest.
+- 2026-12-22: owner chose EUR 150 risk per trade (source: sizing simulation in FOCUS_PLAN.md).

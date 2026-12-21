@@ -13,7 +13,7 @@ Nothing here is a new trading rule: it is a test of the owner's own rules and da
    (Assumes a static drawdown and your historical stats. Real trailing drawdowns are stricter.)
 
 ## Day 1: Decide and write down (no trading needed)
-- [ ] Read the two numbers above. Decide your risk per trade for the coming weeks, and write it in KNOWLEDGE.md.
+- [x] Risk per trade decided: **EUR 150** (2026-12-22), written in KNOWLEDGE.md.
 - [ ] Decide whether to test the 3 filters (no manipulation entries, no Monday, no neutral HTF) as rules for the next 20 trades.
 - [ ] Fix the Notion data errors (2026-04-22, 2026-03-04, 2026-02-23, the empty row on 2026-07-06).
 - [ ] Add a column "Protocol followed? Y/N" to the Notion Track record.
