@@ -1,0 +1,23 @@
+date,outcome,pnl,risk,market,emotion_score,ta_score,trade_mgmt,before,during,after,good_habit,bad_habit
+2026-06-11,Win,900,Reduced,LR,A+,A+,Perfect,Calm;Confident;Went Gym,Great;Confident,Happy;Content,Very patient and waited for the right move,Felt a bit of insecurity but managed it
+2026-06-10,Win,-200,Reduced,LR,A,A,Perfect,Patience;Motivated,Great,Content,Good mental health,Should have read the HTF better
+2026-06-03,Loss,-500,Reduced,LR,C,C,Bad,Calm,Greed,Disappointed;Angry,Wasn't a good day,Overtraded; let my emotions in
+2026-06-01,Loss,-490,Increased,LR,B,B,Bad,Patience,Wanted to make it back,Disappointed,Made a good analysis,
+2026-02-11,Win,885,Increased,LR,A+,A,Perfect,Calm;Patience;Motivated,Great;Confident,Happy;Content,Perfect entry and good trade management,Maybe partialled too early
+2026-02-04,Win,-250,Reduced,LR,A,A,Decent,Patience;Motivated,Great,Happy;Content,HTF OF read was perfect,Entered too late
+2026-02-03,Win,1140,Increased,LR,A,A+,Perfect,Calm;Patience,Great;Confident,Happy;Content,Perfectly read orderflow,Exited manually 1 tick before full profit
+2026-01-09,Win,669,Normal,HR,A+,A+,Perfect,Calm;Motivated;Excited;Went Gym,Chill;Confident;Great,Content;Happy,Great reversal; perfect POI selection,Should have entered with more contracts on these setups
+2026-01-05,Loss,-500,Increased,HR,C,B,Bad,Motivated;Patience,Greed,Disappointed,Nothing good; rushed,Rushed into the position and re-entered
+2026-01-02,Win,400,Reduced,LR,A+,A+,Perfect,Patience;Motivated,Great,Content,Good trade same as mentor,After this move a huge sell-off took place
+2025-12-16,Loss,-500,Increased,LR,A+,B,Bad,Calm;Motivated,Greed;FOMO;Anxiety,Disappointed;Doubting,Still wanted to trade,Bad environment selection
+2025-12-12,Win,316,Reduced,LR,A+,A,Perfect,Excited;Confident,Chill;Great,Content;Happy;Motivated,Only anticipated when sure price was going down,Could have earned more if I stuck to my plan
+2025-12-10,Win,650,Reduced,LR,B,A,Perfect,Calm;Motivated,Bit of sweating,Content;Doubting,Waited past 14:30 to take a trade,Maybe let emotions in when order was filled
+2025-12-09,Win,496,Normal,HR,A+,A,Perfect,Calm;Motivated;Excited,Chill;Confident,Happy;Content;Motivated,Read price action well,Moved SL to BE too early
+2025-12-02,Loss,-250,Normal,HR,B,A,Perfect,Calm;Excited,Chill,Content,Tried to go with continuation,PA wasn't right
+2025-11-25,Loss,-191,Reduced,LR,C,C,Bad,Headache;Calm,FOMO,Disappointed,,Very bad day
+2025-11-18,Loss,-350,Normal,HR,C,C,Bad,Calm;Confident,FOMO,Disappointed,Wasn't the right PA to trade in,Let FOMO in and forced the trade
+2025-11-17,Win,250,Reduced,HR,A,A,Perfect,Motivated;Excited,Bit of anxiety,Content;Motivated,Read price action well,Shorted against a weekly SMT
+2025-11-14,Win,770,Increased,LR,A,A+,Decent,Excited;Motivated,Great;Confident,Happy;Content,Great POI and entry,DOL got hit; should have let runners
+2025-11-04,Win,300,Reduced,HR,A,A,Decent,Headache,Fear of failure;Impatience,Content,Patience for second macro,Moved TP up; got hit later
+2025-11-03,Win,-200,Increased,HR,B,A,Decent,Calm;Patience;Motivated,Chill;Anxiety,Content;Motivated,Aligned with HTF IOF; knew DOL would be hit,A bit of FOMO
+2025-10-31,Win,0,Reduced,HR,A+,NVT,NVT,Calm;Patience,NVT,Happy;Content;Patience,Didn't let emotions take control,Almost let emotions in

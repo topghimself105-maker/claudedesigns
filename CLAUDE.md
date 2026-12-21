@@ -10,6 +10,9 @@ Studio for X/Twitter and YouTube content about automation and trading automation
 - Disclaimer on every trading-related video: "Not financial advice. For educational purposes only. Simulated data." Small, centred at the bottom, light grey on a dark backing, visible for the whole video.
 - Never invent trading rules (ICT or Frank369). If a rule, formula or definition is unclear, ask the owner before building. All numbers shown are simulated or sourced and labelled as such.
 
+## Owner's trading knowledge
+- `trading/KNOWLEDGE.md` is the owner's own protocol, concepts and stats (from Miro + Notion). Read it before any trading work or trading video. Add new lessons to its Growth log with date and source; never add rules the owner did not give. Rebuild `trading/trading_overview.xlsx` with `python3 trading/build_overview.py` (run from `trading/`).
+
 ## Music (all videos)
 - Default soundtrack for every video: `assets/music/heroes_tonight.mp3` (Janji - Heroes Tonight feat. Johnning, NCS). Use ONLY the supplied music: no generated tracks and no generated sound effects. Cut on the beat, put the track's drop on the video's key moment, fade out under the end card, mix to about -14 LUFS with a plain gain change, no clipping.
 - Every export gets a `DESCRIPTION.txt` and a README credit line: "Music: Janji - Heroes Tonight (feat. Johnning) [NCS Release] — ncs.io/ht".

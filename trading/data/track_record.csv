@@ -1,0 +1,94 @@
+date,day,session,category,outcome,pnl,rr1,rr2,htf_iof,mmxm,macro,amd,profile,entry,poi,dol,smt,news
+2026-10-27,Tue,AM,Live,Loss,-313,,,Bullish,MMSM,9:42/10:15,Distribution,Purge&Revert,Range high;IFVG;MSS,243H,243EQ,90M,No News
+2026-10-22,Thu,London,Live,Win,1233,2.3,,Bearish,MMBM,5:45/6:15,Distribution,Purge&Revert,Range Low;CSD;IFVG,243L;PCL,BAG;PCH,90M;30M,No News
+2026-10-21,Wed,AM,Live,Loss,-400,3.1,,Neutral,MMSM,9:42/10:15,Manipulation,Purge&Revert,Range high;CSD;MSS;Breaker,243H;LND HIGH,243EQ,30M,No News
+2026-10-20,Tue,AM,Live,Win,1200,2,3.8,Neutral,MMBM,9:42/10:15,Distribution,Purge&Revert,CSD;IFVG,243L,243H;Internal Range 81;LO3 H,90M;30M,No News
+2026-10-19,Mon,AM,Live,Loss,-600,,,Bullish,MMSM,10:42/11:15,Manipulation,Purge&Revert,CSD;MSS;IFVG,81 fractal,PCL,Daily;30M;London,No News
+2026-09-24,Thu,AM,Live,Loss,-600,4.5,,Bullish,MMSM,9:42/10:15,Accumulation,Purge&Revert,MSS;RB;IFVG,LND HIGH,243EQ,90M;Weekly;Monthly;London,No News
+2026-09-01,Tue,AM,Live,Loss,-400,,,Bearish,MMBM,9:42/10:15,Manipulation,Purge&Revert,CSD;MSS;Breaker,243 EQ,AM1 High,Weekly;10M;3M,
+2026-08-31,Mon,AM,Live,Loss,-200,2.8,4.8,Bearish,MMSM,9:42/10:15,Manipulation,Continuation,CSD;Range high,81 fractal,Asia Low,90M;30M;Weekly;Monthly,No News
+2026-07-09,Thu,AM,Live,Loss,-400,,,Bullish,MMSM,9:42/10:15,Manipulation,Purge&Revert,CSD;MSS;IFVG,PCH,London Low,Daily;London,Unemployment Claims
+2026-07-06,Mon,AM,Live,Loss,-400,,,Bearish,MMSM,9:42/10:15,Manipulation,Purge&Revert,CSD;IFVG,PCH,Asia Low,Daily;3M,PMI
+2026-07-02,Thu,AM,Live,Win,850,3.12,,Bearish,MMSM,9:42/10:15,Distribution,Purge&Revert,MSS;BAG;RB;IFVG,PCH;81 R-High,PCL;Internal Range 81,30M;10M;Daily,NFP
+2026-06-30,Tue,AM,Live,Loss,-650,,,Neutral,MMSM,9:42/10:15,Manipulation,Purge&Revert,MSS;IFVG,PDH 243H,1M BISI,Daily;30M;90M,No News
+2026-06-26,Fri,AM,Live,Win,870,2.8,,Bearish,MMSM,9:42/10:15,Distribution,Purge&Revert,MSS;IFVG,MSS 1M;PCH,PCL;Asia Low,Daily;30M,No News
+2026-06-25,Thu,AM,Live,Loss,-250,,,Bearish,MMBM,9:42/10:15,Manipulation,Purge&Revert,CSD;BISI;MSS,243L,243H,Daily,Pending home sales
+2026-06-24,Wed,AM,Live,Win,1160,2.8,4.4,Bearish,MMSM,9:42/10:15,Distribution,Purge&Revert,MSS;IFVG;Breaker,243H;PCH,BISI;Asia Low,90M;30M;Asia,No News
+2026-06-18,Fri,AM,Live,Loss,-200,,,Bullish,MMSM,9:42/10:15,Manipulation,Purge&Revert,IFVG,PDH;243H,PCL,Daily;10M,No News
+2026-06-12,Fri,AM,Live,Loss,-561,,,Bullish,MMBM,9:42/10:15,Manipulation,Purge&Revert,Breaker;MSS;IFVG,LND Low;47 243,PCH;LND High,London;3M,No News
+2026-06-11,Thu,AM,Live,Win,900,3,,Bearish,MMBM,9:42/10:15,Distribution,Purge&Revert,RB;MSS;IFVG;Breaker,243L;PCL,PCH;15M SIBI,3M;30M;Daily,PPI
+2026-06-10,Wed,AM,Live,Loss,-200,,,Bullish,MMSM,9:42/10:15,Manipulation,Purge&Revert,CSD;MSS;IFVG,LND HIGH,PCL,90M;10M,CPI
+2026-06-08,Mon,PM,Live,Loss,-100,,,Bullish,MMSM,14:45/15:15,Accumulation,Purge&Revert,CSD;MSS,PCH,PCL,90M,No News
+2026-06-05,Fri,AM,Live,Loss,-400,,,Bearish,MMBM,8:42/9:15,Manipulation,Purge&Revert,MSS;RB,Asia Low,PCH,Daily;30M,NFP
+2026-06-03,Wed,AM,Live,Loss,-500,3,,Bearish,MMBM,9:42/10:15,Manipulation,Purge&Revert,MSS;CSD,LND Low,PCH,London;30M,Pending home sales
+2026-06-02,Tue,AM,Live,Win,100,2,,Bullish,MMBM,9:42/10:15,Manipulation;Distribution,Purge&Revert,MSS;IFVG;Breaker,LND Low;47 243,London,10M;London,No News
+2026-06-01,Mon,AM,Live,Loss,-490,,,Bearish,MMSM,9:42/10:15,,Continuation,CSD;OB;MSS,PCH,PCL;PDL,Monthly;London,ISM
+2026-05-22,Fri,AM,Live,Loss,-500,,,Bullish,MMBM,9:42/10:15,Accumulation,Continuation,MSS;CSD,PCH,ATH,30M;3M,No News
+2026-05-21,Thu,AM,Live,Loss,-700,,,Neutral,MMBM,9:42/10:15,Manipulation,Purge&Revert,BISI,PCH,243H,10M;3M,No News
+2026-05-20,Wed,AM,Live,Win,500,5.5,,Bearish,MMSM,9:42/10:15,Accumulation,Purge&Revert,MSS;IFVG;OB,243H;PDH,PCL;53 Mid range,Daily;3M;10M,No News
+2026-05-19,Tue,AM,Live,Win,880,2.8,4.6,Bearish,MMSM,9:42/10:15,Manipulation,Continuation,MSS;IFVG;OB,243H;PCH,PDL;53 Mid range,30M;10M,No News
+2026-05-14,Thu,AM,Live,Win,900,,,Bullish,MMSM,9:42/10:15,Manipulation,Purge&Revert,CSD;MSS;IFVG;Breaker,243H;Asia High;D SIBI,53 Mid range,10M;Asia;Daily,Unemployment Claims
+2026-05-13,Wed,AM,Live,Loss,-500,,,Neutral,MMBM,9:42/10:15,Manipulation,Purge&Revert,CSD;MSS,BISI;Asia Low,PCH,10M;3M;Asia,PPI
+2026-05-12,Tue,AM,Funded,Loss,-250,-3.4,,Neutral,MMSM,9:42/10:15,Distribution,Purge&Revert,IFVG;MSS;CSD,WO;LND HIGH,243L,30M,CPI
+2026-05-08,Fri,AM,Funded,Loss,-400,,,Bullish,MMSM,9:42/10:15,Manipulation,Purge&Revert,MSS;IFVG,PCH,PCL,3M;30M,NFP
+2026-05-04,Mon,AM,Funded,Loss,-400,,,Bullish,MMSM,9:42/10:15,Manipulation,Purge&Revert,MSS,PCH,PCL,Weekly;30M,No News
+2026-04-30,Thu,AM,Funded,Loss,-200,,,Bearish,MMBM,9:42/10:15,Manipulation,Purge&Revert,Breaker;MSS;IFVG,PCL,53 Mid range,90M,PCE
+2026-04-30,Thu,AM,Live,Win,800,,,Bullish,MMSM,8:42/9:15,Distribution,Purge&Revert,MSS;IFVG;CSD,H-SIBI;81H,15M BISI,90M;Asia,Unemployment Claims;Medium impact news
+2026-04-30,Thu,London,Live,Win,560,,,Bullish,MMSM,3:45/4:15,Distribution,Purge&Revert,MSS;IFVG,H-SIBI,PCL,,No News
+2026-04-28,Tue,AM,Live,Win,1430,3.5,,Bullish,MMSM,9:42/10:15,Distribution,Continuation,MSS;CSD;IFVG,H-SIBI,243H;1H SIBI,30M;10M,No News
+2026-04-23,Thu,AM,Live,Win,1340,,,Bullish,MMBM,9:42/10:15,Distribution,Purge&Revert,CSD;MSS;IFVG,PCL;729/243L,Asia High,30M;90M,PMI
+2026-04-22,Wed,AM,Live,Win,-700,,,Bullish,MMSM,9:42/10:15,Distribution,Purge&Revert,Breaker;CSD;MSS,PCH,PCL,Weekly;Daily,No News
+2026-04-21,Tue,AM,Live,Loss,-100,,,Neutral,MMBM,9:42/10:15,Accumulation,Purge&Revert,MSS;IFVG,Asia Low,PCH,London;Asia,Retail sales;Fed
+2026-04-20,Mon,AM,Live,Win,600,,,Neutral,MMSM,9:42/10:15,Distribution,Purge&Revert,CSD;MSS;IFVG,PCH,PCL,30M;3M,No News
+2026-04-16,Thu,AM,Live,Loss,-650,,,Bullish,MMBM,9:42/10:15,Distribution,Purge&Revert,MSS;IFVG,PCH,PCL,90M;London,No News
+2026-04-13,Mon,AM,Live,Loss,-200,,,Neutral,MMBM,9:42/10:15,Accumulation,Continuation,MSS;IFVG,PCH,PWH,30M;10M,No News
+2026-04-10,Fri,AM,Live,Loss,-340,,,Neutral,MMSM,9:42/10:15,Distribution,Purge&Revert,MSS;IFVG;RB;OB,PCH,PCL,90M;30M;Daily,CPI
+2026-03-30,Mon,AM,Live,Loss,-500,,,Bearish,MMBM,9:42/10:15,Manipulation,Purge&Revert,CSD;RB;OB;IFVG,LND Low,53 Mid range,90M;London,Powell Speaks
+2026-03-26,Thu,AM,Live,Win,680,,,Bullish,MMBM,9:42/10:15,Distribution,Purge&Revert,OB;FVG,PCL,PCH,90M;30M;3M,Unemployment Claims
+2026-03-24,Tue,AM,Live,Win,1124,2,3.6,Bearish,MMSM,9:42/10:15,Distribution,Purge&Revert,RB;OB,PCH,PCL;243L,30M;3M,PMI
+2026-03-18,Wed,AM,Live,Loss,-500,,,Bullish,MMBM,13:42/14:15,Distribution,Purge&Revert,MSS;CSD,PDL,PCH,30M;Daily,FOMC
+2026-03-17,Tue,AM,Live,Loss,-120,,,Bullish,MMBM,9:42/10:15,Distribution,Continuation,Breaker;CSD,H-SIBI,Buyside Liq,30M,Pending home sales
+2026-03-13,Fri,AM,Funded,Loss,-400,,,Neutral,MMBM,9:42/10:15,Distribution,Continuation,MSS;BISI,H-SIBI,PDH,30M;10M,JOLTS
+2026-03-12,Thu,PM,Funded,BE,0,,,Bearish,MMSM,12:45/13:15,Distribution,Purge&Revert,BPR;IFVG;MSS,H-SIBI,PCL,90M,Unemployment Claims
+2026-03-11,Wed,PM,Funded,Win,200,2.1,,Neutral,MMBM,13:42/14:15,Distribution,Purge&Revert,IFVG;BPR,PDL,PCH,Daily,CPI
+2026-03-06,Fri,AM,Funded,Loss,-370,,,Bearish,MMSM,9:42/10:15,Manipulation,Continuation,IFVG;BPR,H-SIBI,PDL,90M;30M,FOMC
+2026-03-04,Wed,London,Funded,BE,-400,2.4,,Neutral,MMSM,2:43/3:15,Accumulation,Purge&Revert,CSD;BISI;MSS,PCH,PCL,30M;3M,No News
+2026-03-03,Tue,AM,Funded,Loss,-200,3.2,,Neutral,MMBM,9:42/10:15,Accumulation,Purge&Revert,IFVG,PCL,LND High,90M;30M;10M,No News
+2026-02-25,Wed,AM,Live,BE,13,2.6,,Bullish,MMSM,9:42/10:15,Manipulation,Purge&Revert,RB;IFVG;BPR,H-SIBI,15M BISI,90M;Weekly,No News
+2026-02-24,Tue,AM,Live,Win,1184,2,7.9,Neutral,MMBM,9:42/10:15,Distribution,Purge&Revert,MSS;BPR;IFVG;CSD,H-SIBI,WO;PCH,Daily;Weekly,No News
+2026-02-23,Fri,AM,Live,Win,1250,6.5,,Bullish,MMBM,9:42/10:15,Distribution,Purge&Revert,IFVG;Breaker;CSD,PDL,WO,Daily,CPI
+2026-02-23,Mon,AM,Live,Loss,-181,4.6,,Neutral,MMBM,9:42/10:15,Manipulation,Purge&Revert,CSD;RB;IFVG;Breaker,LND Low,PCH,Asia;London,No News
+2026-02-19,Thu,AM,Live,Loss,-500,,,Bullish,MMBM,9:42/10:15,Distribution,Purge&Revert,MSS;RB;BISI,PDL,PCH,Daily;30M,Unemployment Claims
+2026-02-18,Wed,AM,Live,Win,260,2.6,8.7,Bullish,MMSM,12:45/13:15,Distribution,Purge&Revert,SIBI,PCH,PCL,90M;NQ,FOMC
+2026-02-17,Tue,London,Live,Loss,-270,,,Bullish,MMBM,2:43/3:15,Distribution,Continuation,IFVG;MSS,H-Breaker,Asia High,Weekly;30M;3M,No News
+2026-02-13,Fri,AM,Live,Loss,-160,1.8,,Neutral,MMSM,9:42/10:15,Distribution,Purge&Revert,IFVG;BPR,PCH,PCL,90M;30M,CPI
+2026-02-11,Wed,PM,Live,Win,850,2.5,4.7,Bearish,MMSM,12:45/13:15,Distribution,Continuation,IFVG;RB;OB;CSD,H-SIBI,50% of daily SIBI,Session;Daily,NFP
+2026-02-06,Fri,AM,Live,Loss,-450,,,Bearish,MMSM,9:42/10:15,Manipulation;Accumulation,Purge&Revert,IFVG,H-BISI,London Low,Daily,JOLTS
+2026-02-04,Wed,AM,Live,Loss,-250,,,Bearish,MMSM,9:42/10:15,Distribution,Continuation,MSS;BPR;IFVG,PCH,PDL,10M;30M,many
+2026-02-03,Tue,AM,Live,Win,1140,1.73,3.54,Bearish,MMSM,9:42/10:15,Distribution,Continuation,IFVG;BPR,Asia Low,1H BISI,Yearly;Asia;Daily,JOLTS
+2026-01-26,Mon,AM,Live,Loss,-500,,,Bullish,MMSM,9:42/10:15,Distribution,Purge&Revert,MSS;Breaker;IFVG,PDH,PCL,Daily;90M,No News
+2026-01-23,Fri,AM,Live,Loss,-68,,,Bullish,MMSM,10:42/11:15,Manipulation,Purge&Revert,IFVG;SIBI;BPR,H-SIBI,PCL,Daily,PMI
+2026-01-22,Tue,PM,Live,Loss,-250,,,Neutral,MMSM,12:45/13:15,Manipulation,Purge&Revert,MSS;BISI;SIBI,NY session high,PCL,AM,Unemployment Claims
+2026-01-21,Wed,AM,Live,Loss,-300,,,Bullish,MMSM,10:42/11:15,Manipulation,Purge&Revert,SIBI,PDH,PCL,Daily,Trump speech
+2026-01-20,Tue,AM,Live,Loss,-65,,,Neutral,MMSM,10:42/11:15,Manipulation,Purge&Revert,RB;SIBI,H-SIBI,PCL,30M,No News
+2026-01-13,Tue,AM,Live,Loss,-460,,,Bullish,MMBM,9:42/10:15,Distribution,Purge&Revert,IFVG,PCL;LND Low,Buyside Liq,Asia;London;90M,CPI
+2026-01-09,Fri,AM,Live,Win,669,,,Bullish,MMSM,8:42/9:15,Manipulation,Purge&Revert,IFVG;BPR;FVG;Breaker,PDH,London Low,Monthly,NFP
+2026-01-07,Wed,AM,Live,BE,-86,,,Bullish,MMBM,9:42/10:15,Manipulation,Continuation,IFVG,Asia High,Buyside Liq,90M;10M,PPI
+2026-01-05,Mon,AM,Live,Loss,-450,,,Bullish,MMSM,9:42/10:15,Distribution,Purge&Revert,FVG,H-SIBI;PDH,PWL,Daily;Weekly,PMI
+2026-01-02,Fri,AM,Live,Win,400,,,Bearish,MMBM,9:42/10:15,Manipulation,Continuation,IFVG;Breaker;FVG,LND Low,LND High;D-SIBI,London,No News
+2025-12-18,Thu,AM,Live,Loss,-317,,,Bearish,MMSM,9:42/10:15,Distribution,Continuation,SIBI,H-SIBI,PDL,Daily;3M,CPI
+2025-12-16,Tue,AM,Live,Loss,-500,,,Neutral,MMSM,9:42/10:15,Manipulation,Purge&Revert,RB;IFVG;SIBI,H-Breaker,Asia Low,90M,many
+2025-12-12,Fri,AM,Live,Win,315,,,Bearish,MMSM,9:42/10:15,Distribution,Continuation,BPR;IFVG;SIBI,H-SIBI,PDL,Monthly;Session,No News
+2025-12-11,Thu,AM,Live,Win,350,,,Neutral,MMBM,9:42/10:15,Distribution,Purge&Revert,Breaker;IFVG,PDL,PCH,Session,Unemployment Claims
+2025-12-10,Wed,PM,Live,Win,650,,,Bullish,MMBM,13:42/14:15,Distribution,Purge&Revert,BISI;Breaker,BISI,LND High,Daily;90M,FOMC
+2025-12-09,Tue,AM,Live,Win,496,,,Bullish,MMBM,9:42/10:15,Distribution,Purge&Revert,RB;IFVG,PDL,LND High;PDH,Daily;90M;London,JOLTS
+2025-12-02,Tue,AM,Live,Loss,-250,,,Bullish,MMBM,9:42/10:15,Distribution,Purge&Revert,BISI;BPR,H-BISI,1H SIBI,10M,JOLTS
+2025-12-01,Mon,AM,Live,Loss,-900,,,Neutral,MMSM,10:42/11:15,Distribution,Purge&Revert,SIBI,PCH;H-SIBI,PCL;Asia Low,90M,PPI
+2025-11-18,Tue,AM,Live,Loss,-350,,,Neutral,MMBM,9:42/10:15,Manipulation;Distribution,Purge&Revert,BISI;SIBI,PCL,PCL,90M,No News
+2025-11-17,Mon,AM,Live,Win,250,,,Neutral,MMSM,9:42/10:15,Distribution,Purge&Revert,Breaker;SIBI,H SIBI;D SIBI,PCL,90M,Medium impact news
+2025-11-14,Fri,AM,Live,Win,770,,,Bullish,MMBM,9:42/10:15,Distribution,Purge&Revert,Breaker;RB;CSD,H-BISI,0:00;LND High,Weekly,No News
+2025-11-06,Thu,AM,Live,Loss,-560,,,Neutral,MMBM,9:42/10:15,Manipulation,Purge&Revert,Breaker;SIBI;MSS;BISI,LND Low,PDH,London;30M;ES,No News
+2025-11-05,Tue,AM,Live,Loss,-360,,,Bearish,MMSM,9:42/10:15,Distribution,Purge&Revert,RB;MSS;SIBI,H-SIBI,PDL,90M;ES,PPI
+2025-11-04,Tue,AM,Live,Win,306,,,Bearish,MMSM,10:42/11:15,Distribution,Purge&Revert,MSS;RB;SIBI;IFVG,PCH;H SIBI,LND LOW,30M;ES,No News
+2025-11-03,Mon,AM,Live,Win,200,,,Bullish,MMBM,10:42/11:15,Distribution,Purge&Revert,BISI;Breaker;CSD,NWOG,PDH,ES;Asia;30M,PMI
+2025-11-03,Mon,AM,Live,Loss,-400,,,Bullish,MMBM,9:42/10:15,Distribution,Purge&Revert,Breaker;CSD;MSS,NWOG;Asia Low,PDH,90M;ES;London;Asia,PMI
