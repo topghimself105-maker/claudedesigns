@@ -52,8 +52,11 @@ Overview spreadsheet: `trading_overview.xlsx` (rebuild with `python3 build_overv
 2. Is there a 1m MSS with a body close after the sweep? No: patience, no trade.
 3. Did the MSS leave behind a clear 1m/15s Breaker Block? No: patience, no trade.
 4. **Yes: EXECUTE TRADE.**
-   - Size the position based on drawdown: the risk per trade is a share of the max drawdown limit
-     (see open question 1: the percentage still has to be pinned down).
+   - Size the position based on drawdown (owner, 2026-12-21), on a EUR 2,000 max drawdown:
+     **evaluation account: EUR 400-500 per trade** (owner calls it "5% of 50k"; EUR 500 is 1% of 50k);
+     **funded account: EUR 200-300 per trade**.
+     Note: this differs from the Miro board ("max 5-10% of max drawdown" = EUR 100-200). The owner's
+     current practice is recorded here; the Miro line is kept as the original rule. Owner to decide.
    - Hard stop-loss goes strictly behind the sweep high/low.
 
 ### Step 3: Trade management
@@ -137,14 +140,18 @@ has a few rows where "Win" has a negative PnL (2026-06-10, 2026-02-04, 2025-11-0
 - **LR day = low-resistance day:** price runs straight to the target instead of taking 1 to 2 hours to get there.
 
 ## 4b. Still open
-1. **Sizing:** the Miro board says max 5-10% of the max drawdown. In chat the owner said a 5% risk on a
-   50k account (about EUR 500), which on a EUR 2,000 max drawdown is 25%. Which number is the rule?
-   (5-10% of EUR 2,000 = EUR 100-200 per trade.)
-2. **LR day:** how is a day recognised as LR *before* the session? (The day filter says: in an NFP week,
-   don't trade LR days.)
-3. **SL to BE after TP1:** better or worse for RR and win rate? To be settled by the backtest.
+1. **Sizing:** current practice (EUR 400-500 eval, EUR 200-300 funded on a EUR 2,000 drawdown) is above the
+   Miro rule (EUR 100-200). Math, not a rule: at EUR 500 per trade, 4 losses in a row end the account;
+   at EUR 250, 8; at EUR 150, 13. The longest losing streak in the track record is 6 trades.
+2. **LR / HR day:** the owner can only recognise it **afterwards**, in the trade recap. So it cannot be used
+   as a pre-session filter yet. The day-filter line "don't trade every LR day" (NFP week) stays as written
+   until the owner decides what replaces it. Keep logging LR/HR in every recap.
+3. **SL to BE after TP1:** to be decided by backtesting. Plan: for every backtest trade fill both
+   "Result if SL to BE at TP1" and "Result if held"; after 50+ trades compare total R, win rate and
+   average R, also split by AMD phase and HTF IOF. Then write the winning rule into Step 3.
 
 ## 5. Growth log
 Add new lessons here with a date and the source (video, book page, mentor).
 - 2026-12-21: knowledge base created from Miro + Notion.
 - 2026-12-21: owner answered the first questions (displacement, PO3 only, ICT macros ET, AMD = entry phase, TP1/TP2, LR day).
+- 2026-12-21: sizing per account type recorded; LR/HR only known afterwards; SL-to-BE goes to backtest.
